@@ -1,0 +1,17 @@
+name: arbeitszeitkonto
+description: Arbeitszeitkonto iOS App
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  share_plus: ^7.2.1
+  pdf: ^3.10.7
+
+flutter:
+  uses-material-design: true
